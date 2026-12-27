@@ -1,8 +1,8 @@
 {
   "name": "素晴日导入器（无H版）",
   "icon": "icon.png",
-  "version": "0.1.11",
-  "versionCode": 12,
+  "version": "0.1.12",
+  "versionCode": 13,
   "description": "把素晴日的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。云存档与 CGImporter 手机版同账号互通。",
   "author": "等我刷个美咕噜",
   "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
